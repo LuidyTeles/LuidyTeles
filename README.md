@@ -1,43 +1,33 @@
-# Luidy Teles
+![Luidy Teles — Tecnologia para e-commerce](assets/profile-banner.png)
 
-**Liderança técnica em e-commerce · Integrações, automação e IA aplicada**
+## Sobre mim
 
-Na DÉPAYSER, lidero a frente de tecnologia do e-commerce. Desenvolvo sistemas que conectam ERP, marketplaces e loja própria e capacito a equipe a usar dados nas rotinas de catálogo, campanhas e atendimento.
+Cuido da tecnologia do e-commerce na **DÉPAYSER**. Boa parte do meu trabalho começa com uma pergunta da operação, como “quanto sobrou dessa venda depois do frete e das taxas?”. A partir daí, construo ferramentas que cruzam dados do ERP, dos marketplaces e da loja própria para ajudar a equipe a decidir.
 
-> [!NOTE]
-> **[Explore a demo de pedidos e margem](https://luidy-demo-operacao-commerce.headyember128.chatgpt.site/)**  
-> Compare pedidos fictícios por canal e simule o impacto de frete, comissão e outros custos na margem.
+Estudo Engenharia de Software na Universidade Cruzeiro do Sul. Antes, trabalhei com sistemas de vendas em PHP, Laravel e PostgreSQL.
 
-## Especializações
+## Projeto em destaque
 
-- **Liderança técnica em e-commerce** — ferramentas para a operação, capacitação da equipe e uso de dados nas decisões de precificação e rentabilidade.
-- **Integração de ERP e marketplaces** — conexão de pedidos, produtos e estoque entre Mercado Livre, Shopee, TikTok Shop e loja própria.
-- **Automação e agentes de IA** — fluxos em n8n para análise de mercado, catálogo e mídia paga, com acompanhamento e notificações no Slack.
-- **Desenvolvimento full stack** — aplicações web e APIs com JavaScript, React, Node.js, Express e PostgreSQL. Experiência anterior com PHP e Laravel em sistemas de vendas.
-- **Desenvolvimento desktop para Windows** — aplicações com Electron, React, TypeScript e SQLite.
+### Ferramentas E-commerce
 
-## Projetos em destaque
+Uma central para acompanhar vendas e margem, conferir o estoque e organizar as rotinas da loja. Na demo, dá para abrir um pedido, conferir o que entrou no cálculo da margem e testar uma baixa Full que atualiza o saldo no mesmo navegador.
 
-### Plataforma interna de gestão de e-commerce
+**[Testar a operação com dados fictícios](https://luidy-teles-demos.headyember128.chatgpt.site/?demo=ferramentas)** · [Abrir direto na calculadora](https://luidy-teles-demos.headyember128.chatgpt.site/?demo=ferramentas#margem)
 
-Desenvolvi uma plataforma para reunir pedidos, produtos e estoque dos canais de venda. A ferramenta automatiza cálculos de margem, frete e comissões para apoiar decisões de preço e rentabilidade por canal.
+## Outras demos
 
-**Stack** · JavaScript, Node.js, Express e PostgreSQL
+| Projeto | O que dá para testar |
+| --- | --- |
+| **[Agentes para e-commerce](https://luidy-teles-demos.headyember128.chatgpt.site/?demo=agentes)** | Rodar cenários de estoque, catálogo e SAC e ver uma prévia do resumo para o Slack. |
+| **[Sustent+Ação](https://luidy-teles-demos.headyember128.chatgpt.site/?demo=sustentacao)** · [Código](https://github.com/LuidyTeles/ong-projeto) | Explorar iniciativas e simular uma inscrição de voluntariado. |
+| **[Player de música](https://luidy-teles-demos.headyember128.chatgpt.site/?demo=player)** · [Código](https://github.com/LuidyTeles/Player-Musica-ReactJS) | Ouvir faixas de demonstração, trocar de faixa e ajustar o volume. |
+| **[Studio Ruka](https://luidy-teles-demos.headyember128.chatgpt.site/?demo=studio)** · [Código](https://github.com/LuidyTeles/Studio-Ruka) | Filtrar ambientes e simular uma consulta de projeto. |
 
-### Agentes de IA para a operação de e-commerce
+## Com o que trabalho
 
-Criei agentes para analisar mercado, produtos, estoque e oportunidades. Os fluxos também apoiam a criação de anúncios, a análise de mídia paga e o SAC. A equipe acompanha os resultados pelo Slack.
+- **E-commerce e integrações** · ERP, Mercado Livre, Shopee, TikTok Shop e loja própria.
+- **Desenvolvimento full stack** · JavaScript, React, Node.js, Express e PostgreSQL.
+- **Automação** · Fluxos e agentes para catálogo, estoque e atendimento com n8n e Slack.
+- **Aplicações Windows** · Electron, React, TypeScript e SQLite.
 
-**Stack** · n8n, Slack e integrações com serviços de IA
-
-### Mais projetos públicos
-
-- [Sustent+Ação](https://github.com/LuidyTeles/ong-projeto) — site de ONG com páginas de projetos e formulário de participação.
-- [Player de música em React](https://github.com/LuidyTeles/Player-Musica-ReactJS) — interface de reprodução musical desenvolvida com React e Vite.
-- [Studio Ruka](https://github.com/LuidyTeles/Studio-Ruka) — modelo de site para estúdio.
-
-## Formação e contato
-
-Curso **Engenharia de Software** na Universidade Cruzeiro do Sul.
-
-[Conecte-se comigo no LinkedIn](https://www.linkedin.com/in/luidy-teles/)
+[LinkedIn](https://www.linkedin.com/in/luidy-teles/) · **[Todas as demos](https://luidy-teles-demos.headyember128.chatgpt.site/)**
